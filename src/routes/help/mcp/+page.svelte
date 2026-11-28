@@ -30,7 +30,7 @@
 	<ul>
 		<li>
 			Add, change and remove keyboards (with their plates and PCBs), switches, keycap sets (with
-			their kits) and builds.
+			their kits), deskmats and builds.
 		</li>
 		<li>
 			Keep track of EC (electro-capacitive, Topre-style) parts: domes, sliders, housings, springs
@@ -109,6 +109,7 @@
 			"I bought 110 45g Deskeys domes for $35. Make an EC build of my HHKB with them and my Topre
 			sliders."
 		</li>
+		<li>"Add my Omnitype deskpad, 900 by 400mm, and note that it goes with GMK Olivia."</li>
 		<li>"Which of my keyboards haven't been delivered yet?"</li>
 		<li>"How much have I spent on keycaps this year?"</li>
 		<li>"Show me the public builds in jane's collection."</li>
@@ -123,14 +124,14 @@
 
 	<h2>Good to know</h2>
 	<p>
-		<strong>Who can see what.</strong> Each keyboard, switch, EC part, keycap set and build is public
-		(anyone), visible to signed-in mykeebs users only, or private (just you). Prices you paid are shown
-		to others only if your profile allows it.
+		<strong>Who can see what.</strong> Each keyboard, switch, EC part, keycap set, deskmat and build is
+		public (anyone), visible to signed-in mykeebs users only, or private (just you). Prices you paid are
+		shown to others only if your profile allows it.
 	</p>
 	<p>
 		<strong>Photos.</strong> Give your assistant a photo, or a link to one, and it uploads it for you.
-		Every photo is checked automatically, and only you can see it until it passes. A keyboard or build
-		can have up to 10 photos; a switch, EC part, keycap kit and profile have one each.
+		Every photo is checked automatically, and only you can see it until it passes. A keyboard, build or
+		deskmat can have up to 10 photos; a switch, EC part, keycap kit and profile have one each.
 	</p>
 	<p>
 		Photos must be WebP, at most 2560 pixels on their longest side and at most 1.5 MB. If yours

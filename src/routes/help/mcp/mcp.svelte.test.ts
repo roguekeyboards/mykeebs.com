@@ -66,7 +66,9 @@ describe('MCP guide', () => {
 			.toBeVisible();
 		await expect.element(page.getByText(/Make an EC build/)).toBeVisible();
 		await expect
-			.element(page.getByText(/keyboard, switch, EC part, keycap set and build is public/))
+			.element(
+				page.getByText(/keyboard, switch, EC part, keycap set, deskmat and build is\s+public/)
+			)
 			.toBeVisible();
 		await expect
 			.element(page.getByText(/a switch, EC part, keycap kit and profile have one each/))
@@ -84,6 +86,21 @@ describe('MCP guide', () => {
 			.toBeVisible();
 		await expect
 			.element(page.getByText('"I bought another 90 Oil Kings from KBDfans for $36."'))
+			.toBeVisible();
+	});
+
+	it('covers deskmats', async () => {
+		await render(McpGuide);
+
+		await expect
+			.element(page.getByText(/keycap sets \(with\s+their kits\), deskmats and builds/))
+			.toBeVisible();
+		await expect
+			.element(
+				page.getByText(
+					'"Add my Omnitype deskpad, 900 by 400mm, and note that it goes with GMK Olivia."'
+				)
+			)
 			.toBeVisible();
 	});
 
