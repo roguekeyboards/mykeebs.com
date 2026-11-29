@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.3.0...v1.4.0) (2026-11-28)
+
+
+### Features
+
+* **mcp:** describe deskmats in the MCP guide ([#115](https://github.com/roguekeyboards/mykeebs.com/issues/115)) ([fae7045](https://github.com/roguekeyboards/mykeebs.com/commit/fae7045464c4090d9b34ebaf0ee76da21fdd45de))
+
 ## [1.3.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.2.0...v1.3.0) (2026-11-24)
 
 
