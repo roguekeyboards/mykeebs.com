@@ -159,9 +159,27 @@
 		<strong>Photos from Claude in the cloud.</strong> Chats in Claude on the web, desktop and mobile,
 		and Claude Code's cloud sessions, upload photos from Anthropic's servers rather than your device.
 		Those only reach addresses you've allowed, so the upload can fail with a "host not allowed" error
-		even though the item itself is saved. Claude Code on your own computer isn't affected. To fix it,
-		allow our photo storage once; it applies on every device:
+		even though the item itself is saved. Claude Code on your own computer isn't affected. Chats and Claude
+		Code each keep their own list, so allow our photo storage in the one you use (or both). It only needs
+		doing once, and applies on every device:
 	</p>
+	<CodeBlock code={IMAGE_UPLOAD_HOST} />
+	<p>For chats in Claude:</p>
+	<ol>
+		<li>
+			On <a href="https://claude.ai" rel="external">claude.ai</a>, open <strong>Settings</strong>,
+			then <strong>Capabilities</strong>.
+		</li>
+		<li>
+			Under <strong>Create and edit files</strong>, turn on
+			<strong>Use the internet while making files</strong>.
+		</li>
+		<li>
+			Next to <strong>Allowed websites</strong>, choose <strong>Manage</strong>, add the address
+			above, and then open a new chat.
+		</li>
+	</ol>
+	<p>For Claude Code's cloud sessions:</p>
 	<ol>
 		<li>
 			On <a href="https://claude.ai" rel="external">claude.ai</a>, open <strong>Settings</strong>,
@@ -170,8 +188,7 @@
 		</li>
 		<li>
 			Open <strong>Network access</strong>, leave it on <strong>Limited</strong> with package
-			managers allowed, and add this line to <strong>Allowed domains</strong>:
-			<CodeBlock code={IMAGE_UPLOAD_HOST} />
+			managers allowed, and add the address above to <strong>Allowed domains</strong>.
 		</li>
 		<li>
 			Save your changes (choose <strong>Done</strong> and then

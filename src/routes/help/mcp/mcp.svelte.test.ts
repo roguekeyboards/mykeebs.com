@@ -58,7 +58,7 @@ describe('MCP guide', () => {
 			.toBeVisible();
 	});
 
-	it("says how to allow photo uploads from Claude's cloud environments", async () => {
+	it('says how to allow photo uploads from Claude chats and Claude Code cloud sessions', async () => {
 		await render(McpGuide);
 
 		await expect
@@ -72,6 +72,14 @@ describe('MCP guide', () => {
 		await expect
 			.element(page.getByText(/Claude Code on your own computer isn't affected/))
 			.toBeVisible();
+		await expect
+			.element(page.getByText(/Chats and Claude\s+Code each keep their own list/))
+			.toBeVisible();
+		await expect
+			.element(page.getByText('Use the internet while making files', { exact: true }))
+			.toBeVisible();
+		await expect.element(page.getByText('Allowed websites', { exact: true })).toBeVisible();
+		await expect.element(page.getByText('Allowed domains', { exact: true })).toBeVisible();
 		await expect.element(page.getByText(/start a new chat/)).toBeVisible();
 	});
 
