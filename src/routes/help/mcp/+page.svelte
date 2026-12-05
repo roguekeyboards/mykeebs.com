@@ -3,7 +3,7 @@
 -->
 <script lang="ts">
 	import CodeBlock from '#lib/components/CodeBlock.svelte';
-	import { APP_URL, MCP_URL } from '#lib/links.js';
+	import { APP_URL, IMAGE_UPLOAD_HOST, MCP_URL } from '#lib/links.js';
 </script>
 
 <svelte:head>
@@ -155,6 +155,35 @@
 			/>
 		</li>
 	</ul>
+	<p>
+		<strong>Photos from Claude in the cloud.</strong> Chats in Claude on the web, desktop and mobile,
+		and Claude Code's cloud sessions, upload photos from Anthropic's servers rather than your device.
+		Those only reach addresses you've allowed, so the upload can fail with a "host not allowed" error
+		even though the item itself is saved. Claude Code on your own computer isn't affected. To fix it,
+		allow our photo storage once; it applies on every device:
+	</p>
+	<ol>
+		<li>
+			On the web, open <strong>Settings</strong>, then <strong>Code</strong>, and under
+			<strong>Cloud environments</strong> open <strong>Default</strong> (or the environment you
+			use). In the iOS app, it's <strong>Settings</strong>, then <strong>Claude Code</strong>, then
+			<strong>Manage environments</strong>.
+		</li>
+		<li>
+			Open <strong>Network access</strong>, leave it on <strong>Limited</strong> with package
+			managers allowed, and add this line to <strong>Allowed domains</strong>:
+			<CodeBlock code={IMAGE_UPLOAD_HOST} />
+		</li>
+		<li>
+			Save your changes (on the web, choose <strong>Done</strong> and then
+			<strong>Save changes</strong>) and start a new chat. Chats that are already open keep the old
+			settings.
+		</li>
+	</ol>
+	<p>
+		On a Team or Enterprise plan, an owner may have to allow it for you. Until then, you can add
+		photos in the <a href={APP_URL} rel="external">mykeebs app</a>.
+	</p>
 	<p>
 		<strong>Deleting.</strong> Your assistant can delete things, including your whole account, and deleted
 		items can't be brought back. If a build still uses a keyboard, switch, EC part or keycap set, deleting
