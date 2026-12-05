@@ -164,10 +164,9 @@
 	</p>
 	<ol>
 		<li>
-			On the web, open <strong>Settings</strong>, then <strong>Code</strong>, and under
-			<strong>Cloud environments</strong> open <strong>Default</strong> (or the environment you
-			use). In the iOS app, it's <strong>Settings</strong>, then <strong>Claude Code</strong>, then
-			<strong>Manage environments</strong>.
+			On <a href="https://claude.ai" rel="external">claude.ai</a>, open <strong>Settings</strong>,
+			then <strong>Code</strong>, and under <strong>Cloud environments</strong> open
+			<strong>Default</strong> (or the environment you use).
 		</li>
 		<li>
 			Open <strong>Network access</strong>, leave it on <strong>Limited</strong> with package
@@ -175,7 +174,7 @@
 			<CodeBlock code={IMAGE_UPLOAD_HOST} />
 		</li>
 		<li>
-			Save your changes (on the web, choose <strong>Done</strong> and then
+			Save your changes (choose <strong>Done</strong> and then
 			<strong>Save changes</strong>) and start a new chat. Chats that are already open keep the old
 			settings.
 		</li>
