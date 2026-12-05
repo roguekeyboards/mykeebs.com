@@ -58,6 +58,23 @@ describe('MCP guide', () => {
 			.toBeVisible();
 	});
 
+	it("says how to allow photo uploads from Claude's cloud environments", async () => {
+		await render(McpGuide);
+
+		await expect
+			.element(
+				page.getByText('mykeebs-images-416860882648-mykeebs-api-prod.s3.us-east-2.amazonaws.com', {
+					exact: true
+				})
+			)
+			.toBeVisible();
+		await expect.element(page.getByText(/Photos from Claude in the cloud\./)).toBeVisible();
+		await expect
+			.element(page.getByText(/Claude Code on your own computer isn't affected/))
+			.toBeVisible();
+		await expect.element(page.getByText(/start a new chat/)).toBeVisible();
+	});
+
 	it('covers EC parts and EC builds', async () => {
 		await render(McpGuide);
 
