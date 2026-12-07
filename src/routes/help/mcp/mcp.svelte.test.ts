@@ -61,13 +61,7 @@ describe('MCP guide', () => {
 	it('says how to allow photo uploads from Claude chats and Claude Code cloud sessions', async () => {
 		await render(McpGuide);
 
-		await expect
-			.element(
-				page.getByText('mykeebs-images-416860882648-mykeebs-api-prod.s3.us-east-2.amazonaws.com', {
-					exact: true
-				})
-			)
-			.toBeVisible();
+		await expect.element(page.getByText('uploads.mykeebs.info', { exact: true })).toBeVisible();
 		await expect.element(page.getByText(/Photos from Claude in the cloud\./)).toBeVisible();
 		await expect
 			.element(page.getByText(/Claude Code on your own computer isn't affected/))

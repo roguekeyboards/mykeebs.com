@@ -3,8 +3,7 @@ export const APP_URL = 'https://mykeebs.info';
 export const MCP_URL = 'https://api.mykeebs.info/mcp';
 // Prod's photo storage. The upload URLs mykeebs-api's MCP tools hand out point here, so assistants
 // running in an allowlisted sandbox (such as Claude's cloud environments) must be allowed to reach it.
-export const IMAGE_UPLOAD_HOST =
-	'mykeebs-images-416860882648-mykeebs-api-prod.s3.us-east-2.amazonaws.com';
+export const IMAGE_UPLOAD_HOST = 'uploads.mykeebs.info';
 export const PROFILE_SETTINGS_URL = `${APP_URL}/profile/edit`;
 export const SUPPORT_EMAIL = 'support@mykeebs.com';
 export const DISCOVER_URL = `${APP_URL}/discover`;
