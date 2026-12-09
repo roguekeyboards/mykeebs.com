@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.4.0...v1.5.0) (2026-12-09)
+
+
+### Features
+
+* **mcp:** explain allowing photo uploads from Claude cloud environments ([#133](https://github.com/roguekeyboards/mykeebs.com/issues/133)) ([28b22a7](https://github.com/roguekeyboards/mykeebs.com/commit/28b22a7a45418a80b0e28cc34fefe425aa34f6d2))
+
 ## [1.4.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.3.0...v1.4.0) (2026-11-28)
 
 
