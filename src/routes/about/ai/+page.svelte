@@ -38,9 +38,9 @@
 	<h2>What the developer decided</h2>
 	<ul>
 		<li>
-			<strong>What it stores.</strong> Every data model was worked out field by field: keyboards and their
-			plates and PCBs, switches, keycap sets and their kits, builds, and profiles. Which fields exist,
-			which are required, and which values are allowed.
+			<strong>What it stores.</strong> Every data model was worked out field by field: each kind of part
+			you can track, builds and profiles. Which fields exist, which are required, and which values are
+			allowed.
 		</li>
 		<li>
 			<strong>How it behaves.</strong> The REST API and the MCP tools: every route, request and response,
