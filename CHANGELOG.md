@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.5.0...v1.6.0) (2026-12-16)
+
+
+### Features
+
+* describe artisans, switch mods, availability and expected delivery ([#160](https://github.com/roguekeyboards/mykeebs.com/issues/160)) ([9ca26ec](https://github.com/roguekeyboards/mykeebs.com/commit/9ca26ec85609e9d413a7016fdefd58101d0c8553))
+
 ## [1.5.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.4.0...v1.5.0) (2026-12-09)
 
 
