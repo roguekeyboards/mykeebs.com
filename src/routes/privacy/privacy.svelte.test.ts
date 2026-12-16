@@ -48,6 +48,18 @@ describe('Privacy Policy page', () => {
 		).toContain('mykeebs.com and mykeebs.info');
 	});
 
+	it('keeps photos that fail a check or are taken down for 30 days', async () => {
+		await render(PrivacyPage);
+
+		await expect
+			.element(
+				page.getByText(
+					/Photos that fail, or that we take down, are hidden\. We keep a hidden photo for 30 days/
+				)
+			)
+			.toBeVisible();
+	});
+
 	it('gives the support address as a mail link', async () => {
 		await render(PrivacyPage);
 

@@ -85,15 +85,10 @@ describe('MCP guide', () => {
 			.toBeVisible();
 		await expect.element(page.getByText(/Make an EC build/)).toBeVisible();
 		await expect
-			.element(
-				page.getByText(/keyboard, switch, EC part, keycap set, deskmat and build is\s+public/)
-			)
+			.element(page.getByText(/Everything in your collection, and every build, is public/))
 			.toBeVisible();
 		await expect
-			.element(page.getByText(/a switch, EC part, keycap kit and profile have one each/))
-			.toBeVisible();
-		await expect
-			.element(page.getByText(/keyboard, switch, EC part or keycap set, deleting\s+it fails/))
+			.element(page.getByText(/If a build still uses something you delete, deleting it fails/))
 			.toBeVisible();
 	});
 
@@ -101,7 +96,7 @@ describe('MCP guide', () => {
 		await render(McpGuide);
 
 		await expect
-			.element(page.getByText(/more than one purchase of the same switch or EC part/))
+			.element(page.getByText(/A switch or EC part can have more\s+than one purchase/))
 			.toBeVisible();
 		await expect
 			.element(page.getByText('"I bought another 90 Oil Kings from KBDfans for $36."'))
@@ -112,7 +107,7 @@ describe('MCP guide', () => {
 		await render(McpGuide);
 
 		await expect
-			.element(page.getByText(/keycap sets \(with\s+their kits\), deskmats and builds/))
+			.element(page.getByText(/keycap sets \(with their kits\), artisans and\s+deskmats/))
 			.toBeVisible();
 		await expect
 			.element(
@@ -120,6 +115,37 @@ describe('MCP guide', () => {
 					'"Add my Omnitype deskpad, 900 by 400mm, and note that it goes with GMK Olivia."'
 				)
 			)
+			.toBeVisible();
+	});
+
+	it('covers artisans', async () => {
+		await render(McpGuide);
+
+		await expect
+			.element(page.getByText(/keycaps and artisans,\s+and find what's free/))
+			.toBeVisible();
+		await expect
+			.element(page.getByText(/a switch, EC part, keycap kit, artisan and profile have one each/))
+			.toBeVisible();
+		await expect.element(page.getByText(/Dwarf Factory artisan/)).toBeVisible();
+	});
+
+	it('covers switch mods and splitting a modded batch', async () => {
+		await render(McpGuide);
+
+		await expect.element(page.getByText(/films, stems, springs and lube/)).toBeVisible();
+		await expect.element(page.getByText(/Split them\s+off\."/)).toBeVisible();
+	});
+
+	it('covers expected delivery dates and what is free for a build', async () => {
+		await render(McpGuide);
+
+		await expect.element(page.getByText(/when a group buy is expected to\s+arrive/)).toBeVisible();
+		await expect
+			.element(page.getByText(/switches and keycap sets that have arrived and aren't on/))
+			.toBeVisible();
+		await expect
+			.element(page.getByText('"Which of my switches have at least 70 free for a new build?"'))
 			.toBeVisible();
 	});
 

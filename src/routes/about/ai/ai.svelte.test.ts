@@ -20,6 +20,14 @@ describe('AI statement', () => {
 		await expect.element(page.getByText('— @rogue.serenity')).toBeVisible();
 	});
 
+	it('describes the data models without listing every kind of part', async () => {
+		await render(AiStatement);
+
+		await expect
+			.element(page.getByText(/each kind of part\s+you can track, builds and profiles/))
+			.toBeVisible();
+	});
+
 	it('links the code for every part of mykeebs', async () => {
 		await render(AiStatement);
 

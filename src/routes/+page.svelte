@@ -5,9 +5,14 @@
 
 	const parts = [
 		{ name: 'Keyboards', detail: 'With their plates and PCBs.' },
-		{ name: 'Switches', detail: 'How many you have, and where they came from.' },
-		{ name: 'Keycap sets', detail: 'With the kits you bought.' },
-		{ name: 'Builds', detail: 'Which keyboard, switches and keycaps went together.' }
+		{
+			name: 'Switches',
+			detail: 'How many you have, where they came from, and how you modded them.'
+		},
+		{ name: 'Keycaps', detail: 'Sets with the kits you bought, and artisans to go with them.' },
+		{ name: 'EC parts', detail: 'Domes, sliders, housings and springs for Topre-style boards.' },
+		{ name: 'Deskmats', detail: 'And the keycap sets they go with.' },
+		{ name: 'Builds', detail: "Which parts went together, and what's free for the next one." }
 	];
 
 	const statuses = [
@@ -19,9 +24,9 @@
 
 	const prompts = [
 		'Make a build from my Mode Envoy, the Oil Kings and GMK Olivia, and make it public.',
-		"Which of my keyboards haven't been delivered yet?",
-		'How much have I spent on keycaps this year?',
-		'Hide my prices from other people.'
+		'What do I have free for a new build?',
+		"What's still on its way, and when is it due?",
+		'How much have I spent on keycaps this year?'
 	];
 
 	const audiences = [
@@ -40,7 +45,7 @@
 	<title>mykeebs: your keyboard collection, all in one place</title>
 	<meta
 		name="description"
-		content="Track your keyboards, switches, keycap sets and builds, from planned to delivered, in the app or by asking your AI assistant."
+		content="Track your keyboards, switches, keycaps and builds, from planned to delivered, in the app or by asking your AI assistant."
 	/>
 </svelte:head>
 
@@ -49,8 +54,8 @@
 		<div class="hero-copy">
 			<h1 id="hero-title">Your keyboard collection, all in one place.</h1>
 			<p class="hero-lede">
-				Track your keyboards, switches, keycap sets and builds, from planned to delivered. Keep it
-				up to date in the app, or just ask your AI assistant.
+				Track your keyboards, switches, keycaps and builds, from planned to delivered. Keep it up to
+				date in the app, or just ask your AI assistant.
 			</p>
 			<div class="hero-actions">
 				<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
@@ -129,8 +134,8 @@
 			{/each}
 		</ol>
 		<p class="band-lede">
-			Mark each item as it moves along and see what's still on its way. Record what you paid and
-			where you bought it, and add photos.
+			Mark each item as it moves along, note when a group buy is expected to arrive, and see what's
+			still on its way. Record what you paid and where you bought it, and add photos.
 		</p>
 	</section>
 
@@ -138,8 +143,8 @@
 		<div>
 			<h2 id="visibility-title">You decide who sees what</h2>
 			<p>
-				Every keyboard, switch, keycap set and build has its own setting. What you paid stays hidden
-				from others unless you choose to show it in your profile.
+				Everything in your collection, and every build, has its own setting. What you paid stays
+				hidden from others unless you choose to show it in your profile.
 			</p>
 		</div>
 		<ul class="audiences" role="list">
@@ -157,7 +162,8 @@
 		<h2 id="discover-title">See what others are building</h2>
 		<p class="band-lede">
 			Browse other builders' public collections and builds, and find people in the builder
-			directory.
+			directory. Share a link to your public builds and items, and it shows a preview in apps like
+			Discord.
 		</p>
 		<p><a href={DISCOVER_URL} rel="external">Discover builders</a></p>
 	</section>
@@ -353,7 +359,7 @@
 
 	.parts {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
 		gap: 1.5rem 2rem;
 	}
 

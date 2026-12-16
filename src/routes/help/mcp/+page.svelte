@@ -29,20 +29,33 @@
 	</p>
 	<ul>
 		<li>
-			Add, change and remove keyboards (with their plates and PCBs), switches, keycap sets (with
-			their kits), deskmats and builds.
+			<strong>Your collection.</strong> Add, change and remove keyboards (with their plates and PCBs),
+			switches, keycap sets (with their kits), artisans and deskmats. Keep track of EC (electro-capacitive,
+			Topre-style) parts too: domes, sliders, housings, springs and silencing rings, each bought on its
+			own. Add and remove their photos.
 		</li>
 		<li>
-			Keep track of EC (electro-capacitive, Topre-style) parts: domes, sliders, housings, springs
-			and silencing rings, each bought on its own, and put them together into EC builds.
+			<strong>Purchases.</strong> Record where you bought each thing, what you paid, and when it was ordered,
+			shipped and delivered, or when a group buy is expected to arrive. A switch or EC part can have more
+			than one purchase, such as a restock or a second order.
 		</li>
 		<li>
-			Record more than one purchase of the same switch or EC part, such as a restock or a second
-			order.
+			<strong>Mods.</strong> Record how you modded your switches: films, stems, springs and lube. If you
+			only modded some of a batch, split those off into a switch of their own, and what you paid is divided
+			between them.
 		</li>
-		<li>Add and remove photos.</li>
-		<li>Set up and edit your profile: username, bio, links, avatar and price preferences.</li>
-		<li>Look through other people's public collections and the profile directory.</li>
+		<li>
+			<strong>Builds.</strong> Put a keyboard together with its switches or EC parts, keycaps and artisans,
+			and find what's free for the next one: switches and keycap sets that have arrived and aren't on
+			a keyboard's current build.
+		</li>
+		<li>
+			<strong>Your profile.</strong> Set up and edit your username, bio, links, avatar and price preferences.
+		</li>
+		<li>
+			<strong>Other builders.</strong> Look through other people's public collections and the profile
+			directory.
+		</li>
 	</ul>
 	<p>
 		It acts as you: it can see and change only what you could, and other people see only what you've
@@ -104,13 +117,22 @@
 	<ul>
 		<li>"Add my Gateron Oil Kings to mykeebs. I bought 90 of them from KBDfans for $40."</li>
 		<li>"I bought another 90 Oil Kings from KBDfans for $36."</li>
-		<li>"Make a build from my Mode Envoy, the Oil Kings and GMK Olivia, and make it public."</li>
+		<li>
+			"I lubed 70 of my Oil Kings with Krytox 205g0 and filmed them with Deskeys films. Split them
+			off."
+		</li>
+		<li>
+			"Make a build from my Mode Envoy, the modded Oil Kings and GMK Olivia, and make it public."
+		</li>
+		<li>"Add my Dwarf Factory artisan in the Olivia colorway and put it on the Envoy build."</li>
 		<li>
 			"I bought 110 45g Deskeys domes for $35. Make an EC build of my HHKB with them and my Topre
 			sliders."
 		</li>
 		<li>"Add my Omnitype deskpad, 900 by 400mm, and note that it goes with GMK Olivia."</li>
-		<li>"Which of my keyboards haven't been delivered yet?"</li>
+		<li>"I joined the GMK Botanical group buy for $140. It's expected next June."</li>
+		<li>"What's still on its way, and when is it due?"</li>
+		<li>"Which of my switches have at least 70 free for a new build?"</li>
 		<li>"How much have I spent on keycaps this year?"</li>
 		<li>"Show me the public builds in jane's collection."</li>
 		<li>"Hide my prices from other people."</li>
@@ -124,14 +146,14 @@
 
 	<h2>Good to know</h2>
 	<p>
-		<strong>Who can see what.</strong> Each keyboard, switch, EC part, keycap set, deskmat and build is
-		public (anyone), visible to signed-in mykeebs users only, or private (just you). Prices you paid are
-		shown to others only if your profile allows it.
+		<strong>Who can see what.</strong> Everything in your collection, and every build, is public (anyone),
+		visible to signed-in mykeebs users only, or private (just you). Prices you paid are shown to others
+		only if your profile allows it.
 	</p>
 	<p>
 		<strong>Photos.</strong> Give your assistant a photo, or a link to one, and it uploads it for you.
 		Every photo is checked automatically, and only you can see it until it passes. A keyboard, build or
-		deskmat can have up to 10 photos; a switch, EC part, keycap kit and profile have one each.
+		deskmat can have up to 10 photos; a switch, EC part, keycap kit, artisan and profile have one each.
 	</p>
 	<p>
 		Photos must be WebP, at most 2560 pixels on their longest side and at most 1.5 MB. If yours
@@ -202,9 +224,9 @@
 	</p>
 	<p>
 		<strong>Deleting.</strong> Your assistant can delete things, including your whole account, and deleted
-		items can't be brought back. If a build still uses a keyboard, switch, EC part or keycap set, deleting
-		it fails unless you also delete the builds that use it. Most assistants ask before using a tool; read
-		what it's about to do before you allow anything that deletes.
+		items can't be brought back. If a build still uses something you delete, deleting it fails unless
+		you also delete the builds that use it. Most assistants ask before using a tool; read what it's about
+		to do before you allow anything that deletes.
 	</p>
 	<p>
 		<strong>Updates.</strong> When mykeebs changes what your assistant can do, an assistant that was

@@ -9,7 +9,7 @@
 
 <article class="doc">
 	<h1>Privacy Policy</h1>
-	<p class="doc-updated">Last updated: November 2, 2026</p>
+	<p class="doc-updated">Last updated: December 15, 2026</p>
 
 	<p>
 		mykeebs is a place to keep track of your mechanical keyboards, switches, keycaps and builds.
@@ -30,7 +30,8 @@
 	</p>
 	<p>
 		<strong>What you add.</strong> Your profile (username, preferences, avatar) and everything you put
-		in your collection: keyboards, switches, keycap sets, builds, prices you paid, and photos.
+		in your collection, such as the parts you own or have on order, the builds you make from them, what
+		you paid, and photos.
 	</p>
 	<p>
 		<strong>Logs.</strong> Our servers log each request, including your IP address and user ID. We use
@@ -53,8 +54,8 @@
 	<h2>Photo checks</h2>
 	<p>
 		Every photo you upload is checked automatically by Amazon Rekognition for inappropriate content.
-		Photos that fail are hidden. We keep a rejected photo for 30 days, in case it was a mistake,
-		then delete it.
+		Photos that fail, or that we take down, are hidden. We keep a hidden photo for 30 days, in case
+		it was a mistake, then delete it.
 	</p>
 
 	<h2>Who else handles your data</h2>

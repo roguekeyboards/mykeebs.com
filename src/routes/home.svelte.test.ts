@@ -43,9 +43,23 @@ describe('landing page', () => {
 	it('names everything you can track', async () => {
 		await render(HomePage);
 
-		for (const part of ['Keyboards', 'Switches', 'Keycap sets', 'Builds']) {
+		for (const part of ['Keyboards', 'Switches', 'Keycaps', 'EC parts', 'Deskmats', 'Builds']) {
 			await expect.element(page.getByRole('heading', { name: part, exact: true })).toBeVisible();
 		}
+		await expect.element(page.getByText(/how you modded them/)).toBeVisible();
+		await expect.element(page.getByText(/artisans to go with them/)).toBeVisible();
+	});
+
+	it("suggests asking what's free and what's on its way", async () => {
+		await render(HomePage);
+
+		await expect.element(page.getByText('What do I have free for a new build?')).toBeVisible();
+		await expect
+			.element(page.getByText("What's still on its way, and when is it due?"))
+			.toBeVisible();
+		await expect
+			.element(page.getByText(/note when a group buy is expected to arrive/))
+			.toBeVisible();
 	});
 
 	it('shows the order statuses in order', async () => {
@@ -61,6 +75,14 @@ describe('landing page', () => {
 			'Shipped',
 			'Delivered'
 		]);
+	});
+
+	it('mentions sharing links to public builds and items', async () => {
+		await render(HomePage);
+
+		await expect
+			.element(page.getByText(/Share a link to your public builds and items/))
+			.toBeVisible();
 	});
 
 	it('links Discover in the app and the AI statement', async () => {
