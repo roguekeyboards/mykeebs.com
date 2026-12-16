@@ -125,9 +125,17 @@ describe('MCP guide', () => {
 			.element(page.getByText(/keycaps and artisans,\s+and find what's free/))
 			.toBeVisible();
 		await expect
-			.element(page.getByText(/a switch, EC part, keycap kit, artisan and profile have one each/))
+			.element(page.getByText(/a switch, EC part, keycap kit, artisan and profile\s+have one each/))
 			.toBeVisible();
 		await expect.element(page.getByText(/Dwarf Factory artisan/)).toBeVisible();
+	});
+
+	it("says a photo isn't shown to anyone until it passes its check", async () => {
+		await render(McpGuide);
+
+		await expect
+			.element(page.getByText(/isn't shown to anyone, you included, until it\s+passes/))
+			.toBeVisible();
 	});
 
 	it('covers switch mods and splitting a modded batch', async () => {

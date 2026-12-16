@@ -152,8 +152,9 @@
 	</p>
 	<p>
 		<strong>Photos.</strong> Give your assistant a photo, or a link to one, and it uploads it for you.
-		Every photo is checked automatically, and only you can see it until it passes. A keyboard, build or
-		deskmat can have up to 10 photos; a switch, EC part, keycap kit, artisan and profile have one each.
+		Every photo is checked automatically, and isn't shown to anyone, you included, until it passes. A
+		keyboard, build or deskmat can have up to 10 photos; a switch, EC part, keycap kit, artisan and profile
+		have one each.
 	</p>
 	<p>
 		Photos must be WebP, at most 2560 pixels on their longest side and at most 1.5 MB. If yours
