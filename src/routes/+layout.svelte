@@ -7,7 +7,7 @@
 	import appleTouchIcon from '@roguekeyboards/mykeebs-brand/apple-touch-icon.png';
 	import logo from '@roguekeyboards/mykeebs-brand/logo-horizontal-on-dark.svg';
 	import mark from '@roguekeyboards/mykeebs-brand/mark-on-dark.svg';
-	import { APP_URL } from '#lib/links.js';
+	import { APP_URL, DISCORD_URL, ROGUE_KEYBOARDS_URL } from '#lib/links.js';
 
 	let { children } = $props();
 </script>
@@ -39,4 +39,6 @@
 	<a href={resolve('/terms')}>Terms of Service</a>
 	<a href={resolve('/contact')}>Contact</a>
 	<a href={APP_URL} rel="external">mykeebs app</a>
+	<a href={DISCORD_URL} rel="external">Discord</a>
+	<a href={ROGUE_KEYBOARDS_URL} rel="external">Rogue Keyboards</a>
 </footer>

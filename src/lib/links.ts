@@ -7,3 +7,5 @@ export const IMAGE_UPLOAD_HOST = 'uploads.mykeebs.info';
 export const PROFILE_SETTINGS_URL = `${APP_URL}/profile/edit`;
 export const SUPPORT_EMAIL = 'support@mykeebs.com';
 export const DISCOVER_URL = `${APP_URL}/discover`;
+export const DISCORD_URL = 'https://discord.gg/3xs65baqhd';
+export const ROGUE_KEYBOARDS_URL = 'https://roguekeyboards.com';

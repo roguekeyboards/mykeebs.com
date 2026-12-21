@@ -75,6 +75,18 @@ describe('root layout', () => {
 			.toHaveAttribute('href', '/about/ai');
 	});
 
+	it('links the Discord server and Rogue Keyboards from the footer', async () => {
+		await renderLayout();
+		const footer = page.getByRole('contentinfo');
+
+		await expect
+			.element(footer.getByRole('link', { name: 'Discord' }))
+			.toHaveAttribute('href', 'https://discord.gg/3xs65baqhd');
+		await expect
+			.element(footer.getByRole('link', { name: 'Rogue Keyboards' }))
+			.toHaveAttribute('href', 'https://roguekeyboards.com');
+	});
+
 	it('links the contact page from the footer', async () => {
 		await renderLayout();
 
