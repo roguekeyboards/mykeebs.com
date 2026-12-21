@@ -36,14 +36,11 @@ describe('root layout', () => {
 			.toHaveAttribute('href', '/');
 	});
 
-	it('links the prod app from the header and the footer', async () => {
+	it('links the prod app from the header', async () => {
 		await renderLayout();
 
 		await expect
 			.element(page.getByRole('banner').getByRole('link', { name: 'Open the app' }))
-			.toHaveAttribute('href', 'https://mykeebs.info');
-		await expect
-			.element(page.getByRole('contentinfo').getByRole('link', { name: 'mykeebs app' }))
 			.toHaveAttribute('href', 'https://mykeebs.info');
 	});
 

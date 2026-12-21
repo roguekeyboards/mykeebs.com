@@ -38,7 +38,6 @@
 	<a href={resolve('/privacy')}>Privacy Policy</a>
 	<a href={resolve('/terms')}>Terms of Service</a>
 	<a href={resolve('/contact')}>Contact</a>
-	<a href={APP_URL} rel="external">mykeebs app</a>
 	<a href={DISCORD_URL} rel="external">Discord</a>
 	<a href={ROGUE_KEYBOARDS_URL} rel="external">Rogue Keyboards</a>
 </footer>
