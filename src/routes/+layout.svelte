@@ -38,11 +38,11 @@
 		<a href={resolve('/help/mcp')}>Use with AI Assistants</a>
 		<a href={resolve('/about/ai')}>How AI Is Used</a>
 		<a href={resolve('/contact')}>Contact</a>
-		<a href={DISCORD_URL} rel="external" class="footer-discord">
-			<img src={discordLogo} alt="" width="16" height="12" />
-			Join the Discord
-		</a>
 	</nav>
+	<a href={DISCORD_URL} rel="external" class="footer-discord">
+		<img src={discordLogo} alt="" width="16" height="12" />
+		Join the Discord
+	</a>
 	<div class="footer-legal">
 		<p>© {year} <a href={ROGUE_KEYBOARDS_URL} rel="external">Rogue Keyboards LLC</a></p>
 		<nav aria-label="Legal">
