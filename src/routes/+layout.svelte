@@ -11,6 +11,7 @@
 	import { APP_URL, DISCORD_URL, ROGUE_KEYBOARDS_URL } from '#lib/links.js';
 
 	let { children } = $props();
+	// Prerendered with the build's year; hydration rewrites the text with the visitor's.
 	const year = new Date().getFullYear();
 </script>
 

@@ -48,6 +48,16 @@ describe('Privacy Policy page', () => {
 		).toContain('mykeebs.com and mykeebs.info');
 	});
 
+	it('says what happens to posts on the community Discord server', async () => {
+		await render(PrivacyPage);
+
+		const discord = page.getByRole('listitem').filter({ hasText: /^Discord:/ });
+		await expect.element(discord).toBeVisible();
+		const text = discord.element().textContent?.replace(/\s+/g, ' ');
+		expect(text).toContain('community server');
+		expect(text).toContain('under its own privacy policy');
+	});
+
 	it('keeps photos that fail a check or are taken down for 30 days', async () => {
 		await render(PrivacyPage);
 
