@@ -9,7 +9,7 @@
 
 <article class="doc">
 	<h1>Privacy Policy</h1>
-	<p class="doc-updated">Last updated: December 15, 2026</p>
+	<p class="doc-updated">Last updated: December 21, 2026</p>
 
 	<p>
 		mykeebs is a place to keep track of your mechanical keyboards, switches, keycaps and builds.
@@ -73,7 +73,11 @@
 		<li>
 			<strong>Cloudflare:</strong> hosts the websites, mykeebs.com and mykeebs.info, and routes traffic.
 		</li>
-		<li><strong>Discord:</strong> only to sign you in.</li>
+		<li>
+			<strong>Discord:</strong> signs you in. We also run a community server on Discord, which you can
+			join if you want. What you post there is seen by its members and handled by Discord under its own
+			privacy policy, not stored by mykeebs.
+		</li>
 	</ul>
 
 	<h2>Your browser</h2>

@@ -36,50 +36,73 @@ describe('root layout', () => {
 			.toHaveAttribute('href', '/');
 	});
 
-	it('links the prod app from the header and the footer', async () => {
+	it('links the prod app from the header', async () => {
 		await renderLayout();
 
 		await expect
 			.element(page.getByRole('banner').getByRole('link', { name: 'Open the app' }))
 			.toHaveAttribute('href', 'https://mykeebs.info');
-		await expect
-			.element(page.getByRole('contentinfo').getByRole('link', { name: 'mykeebs app' }))
-			.toHaveAttribute('href', 'https://mykeebs.info');
 	});
 
-	it('links the legal pages from the footer', async () => {
+	it('links the guides and contact page from the footer navigation', async () => {
+		await renderLayout();
+		const nav = page.getByRole('navigation', { name: 'Footer' });
+
+		for (const [name, href] of [
+			['Use with AI Assistants', '/help/mcp'],
+			['How AI Is Used', '/about/ai'],
+			['Contact', '/contact']
+		]) {
+			await expect.element(nav.getByRole('link', { name })).toHaveAttribute('href', href);
+		}
+	});
+
+	it('leaves Home out of the footer, since the logo already goes home', async () => {
+		await renderLayout();
+
+		await expect
+			.element(page.getByRole('contentinfo').getByRole('link', { name: 'Home' }))
+			.not.toBeInTheDocument();
+	});
+
+	it('invites people to the Discord server on its own first row, above the links and the legal row', async () => {
+		await renderLayout();
+		const discord = page.getByRole('contentinfo').getByRole('link', { name: 'Join the Discord' });
+
+		await expect.element(discord).toHaveAttribute('href', 'https://discord.gg/3xs65baqhd');
+		const links = page.getByRole('navigation', { name: 'Footer' }).element();
+		const legal = page.getByRole('navigation', { name: 'Legal' }).element();
+		const box = discord.element().getBoundingClientRect();
+		expect(links.getBoundingClientRect().top).toBeGreaterThan(box.bottom - 1);
+		expect(legal.getBoundingClientRect().top).toBeGreaterThan(
+			links.getBoundingClientRect().bottom - 1
+		);
+	});
+
+	it('underlines the Rogue Keyboards credit link, which sits in running text', async () => {
+		await renderLayout();
+		const credit = page.getByRole('contentinfo').getByRole('link', { name: 'Rogue Keyboards LLC' });
+
+		await expect.element(credit).toBeVisible();
+		expect(getComputedStyle(credit.element()).textDecorationLine).toBe('underline');
+	});
+
+	it('credits Rogue Keyboards and links the legal pages in the bottom row', async () => {
 		await renderLayout();
 		const footer = page.getByRole('contentinfo');
+		const legal = page.getByRole('navigation', { name: 'Legal' });
 
 		await expect
-			.element(footer.getByRole('link', { name: 'Privacy Policy' }))
+			.element(footer.getByText(`© ${new Date().getFullYear()}`, { exact: false }))
+			.toBeVisible();
+		await expect
+			.element(footer.getByRole('link', { name: 'Rogue Keyboards LLC' }))
+			.toHaveAttribute('href', 'https://roguekeyboards.com');
+		await expect
+			.element(legal.getByRole('link', { name: 'Privacy' }))
 			.toHaveAttribute('href', '/privacy');
 		await expect
-			.element(footer.getByRole('link', { name: 'Terms of Service' }))
+			.element(legal.getByRole('link', { name: 'Terms' }))
 			.toHaveAttribute('href', '/terms');
-	});
-
-	it('links the MCP guide from the footer', async () => {
-		await renderLayout();
-
-		await expect
-			.element(page.getByRole('contentinfo').getByRole('link', { name: 'Use with AI Assistants' }))
-			.toHaveAttribute('href', '/help/mcp');
-	});
-
-	it('links the AI statement from the footer', async () => {
-		await renderLayout();
-
-		await expect
-			.element(page.getByRole('contentinfo').getByRole('link', { name: 'How AI Is Used' }))
-			.toHaveAttribute('href', '/about/ai');
-	});
-
-	it('links the contact page from the footer', async () => {
-		await renderLayout();
-
-		await expect
-			.element(page.getByRole('contentinfo').getByRole('link', { name: 'Contact' }))
-			.toHaveAttribute('href', '/contact');
 	});
 });
