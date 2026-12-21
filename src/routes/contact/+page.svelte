@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { PROFILE_SETTINGS_URL, SUPPORT_EMAIL } from '#lib/links.js';
+	import { DISCORD_URL, PROFILE_SETTINGS_URL, SUPPORT_EMAIL } from '#lib/links.js';
 </script>
 
 <svelte:head>
@@ -11,7 +11,8 @@
 <article class="doc">
 	<h1>Contact</h1>
 	<p class="doc-lede">
-		Email <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> about anything to do with mykeebs.
+		Email <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> about anything to do with mykeebs, or
+		come and talk to us on our <a href={DISCORD_URL} rel="external">Discord server</a>.
 	</p>
 
 	<h2>Something missing from a list</h2>
@@ -23,7 +24,8 @@
 	<h2>Problems and ideas</h2>
 	<p>
 		Report a bug, ask a question or suggest a feature. For a bug, say what you were doing and which
-		browser or device you were on.
+		browser or device you were on. Email us, or post on the Discord server, where other builders can
+		chime in too.
 	</p>
 
 	<h2>AI assistants</h2>
@@ -36,7 +38,8 @@
 	<p>
 		You can delete your whole account yourself from your
 		<a href={PROFILE_SETTINGS_URL} rel="external">profile settings</a> in the app. For anything else
-		about your data, email us from the address on your Discord account so we can match it to your
-		mykeebs account. The <a href={resolve('/privacy')}>privacy policy</a> lists what you can ask for.
+		about your data, email us rather than posting on Discord, and send it from the address on your
+		Discord account so we can match it to your mykeebs account. The
+		<a href={resolve('/privacy')}>privacy policy</a> lists what you can ask for.
 	</p>
 </article>

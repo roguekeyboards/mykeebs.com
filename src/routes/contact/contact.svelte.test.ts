@@ -12,6 +12,14 @@ describe('Contact page', () => {
 			.toHaveAttribute('href', 'mailto:support@mykeebs.com');
 	});
 
+	it('links the Discord server', async () => {
+		await render(ContactPage);
+
+		await expect
+			.element(page.getByRole('link', { name: 'Discord server' }))
+			.toHaveAttribute('href', 'https://discord.gg/3xs65baqhd');
+	});
+
 	it("links this site's MCP guide and privacy policy", async () => {
 		await render(ContactPage);
 
