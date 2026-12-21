@@ -65,7 +65,7 @@ describe('root layout', () => {
 			.not.toBeInTheDocument();
 	});
 
-	it('invites people to the Discord server on its own row, between the links and the legal row', async () => {
+	it('invites people to the Discord server on its own first row, above the links and the legal row', async () => {
 		await renderLayout();
 		const discord = page.getByRole('contentinfo').getByRole('link', { name: 'Join the Discord' });
 
@@ -73,8 +73,10 @@ describe('root layout', () => {
 		const links = page.getByRole('navigation', { name: 'Footer' }).element();
 		const legal = page.getByRole('navigation', { name: 'Legal' }).element();
 		const box = discord.element().getBoundingClientRect();
-		expect(box.top).toBeGreaterThan(links.getBoundingClientRect().bottom - 1);
-		expect(legal.getBoundingClientRect().top).toBeGreaterThan(box.bottom - 1);
+		expect(links.getBoundingClientRect().top).toBeGreaterThan(box.bottom - 1);
+		expect(legal.getBoundingClientRect().top).toBeGreaterThan(
+			links.getBoundingClientRect().bottom - 1
+		);
 	});
 
 	it('credits Rogue Keyboards and links the legal pages in the bottom row', async () => {
