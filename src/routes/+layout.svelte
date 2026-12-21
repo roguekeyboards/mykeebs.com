@@ -7,9 +7,11 @@
 	import appleTouchIcon from '@roguekeyboards/mykeebs-brand/apple-touch-icon.png';
 	import logo from '@roguekeyboards/mykeebs-brand/logo-horizontal-on-dark.svg';
 	import mark from '@roguekeyboards/mykeebs-brand/mark-on-dark.svg';
+	import discordLogo from '#lib/assets/discord/Discord-Symbol-White.svg';
 	import { APP_URL, DISCORD_URL, ROGUE_KEYBOARDS_URL } from '#lib/links.js';
 
 	let { children } = $props();
+	const year = new Date().getFullYear();
 </script>
 
 <svelte:head>
@@ -32,12 +34,20 @@
 	{@render children()}
 </main>
 <footer class="site-footer">
-	<a href={resolve('/')}>Home</a>
-	<a href={resolve('/help/mcp')}>Use with AI Assistants</a>
-	<a href={resolve('/about/ai')}>How AI Is Used</a>
-	<a href={resolve('/privacy')}>Privacy Policy</a>
-	<a href={resolve('/terms')}>Terms of Service</a>
-	<a href={resolve('/contact')}>Contact</a>
-	<a href={DISCORD_URL} rel="external">Discord</a>
-	<a href={ROGUE_KEYBOARDS_URL} rel="external">Rogue Keyboards</a>
+	<nav aria-label="Footer" class="footer-links">
+		<a href={resolve('/help/mcp')}>Use with AI Assistants</a>
+		<a href={resolve('/about/ai')}>How AI Is Used</a>
+		<a href={resolve('/contact')}>Contact</a>
+		<a href={DISCORD_URL} rel="external" class="footer-discord">
+			<img src={discordLogo} alt="" width="16" height="12" />
+			Join the Discord
+		</a>
+	</nav>
+	<div class="footer-legal">
+		<p>© {year} <a href={ROGUE_KEYBOARDS_URL} rel="external">Rogue Keyboards LLC</a></p>
+		<nav aria-label="Legal">
+			<a href={resolve('/privacy')}>Privacy</a>
+			<a href={resolve('/terms')}>Terms</a>
+		</nav>
+	</div>
 </footer>
