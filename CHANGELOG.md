@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.6.0...v1.7.0) (2026-12-21)
+
+
+### Features
+
+* link the Discord server and Rogue Keyboards, and rework the footer ([#181](https://github.com/roguekeyboards/mykeebs.com/issues/181)) ([411d040](https://github.com/roguekeyboards/mykeebs.com/commit/411d0404708f96e7f7958d661e9154ef50a96421))
+
 ## [1.6.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.5.0...v1.6.0) (2026-12-16)
 
 
