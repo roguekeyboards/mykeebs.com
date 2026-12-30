@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.8.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.7.0...v1.8.0) (2026-12-30)
+
+
+### Features
+
+* replace the template-looking sections on the landing page ([#208](https://github.com/roguekeyboards/mykeebs.com/issues/208)) ([1185158](https://github.com/roguekeyboards/mykeebs.com/commit/1185158bad0780853a39438330a1adba31e6b404))
+* show the app and a real build on the landing page ([#207](https://github.com/roguekeyboards/mykeebs.com/issues/207)) ([a986c66](https://github.com/roguekeyboards/mykeebs.com/commit/a986c66c9e749335a53c7b535589a74630a03ad6))
+* write a more specific landing page headline ([#205](https://github.com/roguekeyboards/mykeebs.com/issues/205)) ([1e88de2](https://github.com/roguekeyboards/mykeebs.com/commit/1e88de291a249ffbbfc2bb36fc1ee2483fad2650))
+
 ## [1.7.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.6.0...v1.7.0) (2026-12-21)
 
 
