@@ -10,8 +10,12 @@ describe('landing page', () => {
 
 		await expect
 			.element(page.getByRole('heading', { level: 1 }))
-			.toHaveTextContent('Your keyboard collection, all in one place.');
-		expect(document.title).toBe('mykeebs: your keyboard collection, all in one place');
+			.toHaveTextContent('Track your keyboards from group buy to finished build.');
+		expect(document.title).toBe('mykeebs: track your keyboards from group buy to finished build');
+		await expect.element(page.getByText(/see what's free for the next/)).toBeVisible();
+		await expect
+			.element(page.getByText("It's free, and all you need is a Discord account."))
+			.toBeVisible();
 	});
 
 	it('sends sign-in to the app', async () => {

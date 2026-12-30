@@ -42,7 +42,7 @@
 </script>
 
 <svelte:head>
-	<title>mykeebs: your keyboard collection, all in one place</title>
+	<title>mykeebs: track your keyboards from group buy to finished build</title>
 	<meta
 		name="description"
 		content="Track your keyboards, switches, keycaps and builds, from planned to delivered, in the app or by asking your AI assistant."
@@ -52,16 +52,16 @@
 <div class="landing">
 	<section class="hero" aria-labelledby="hero-title">
 		<div class="hero-copy">
-			<h1 id="hero-title">Your keyboard collection, all in one place.</h1>
+			<h1 id="hero-title">Track your keyboards from group buy to finished build.</h1>
 			<p class="hero-lede">
-				Track your keyboards, switches, keycaps and builds, from planned to delivered. Keep it up to
-				date in the app, or just ask your AI assistant.
+				Keep your switches, keycaps and spare parts in one place, and see what's free for the next
+				board. Update it in the app, or just ask your AI assistant.
 			</p>
 			<div class="hero-actions">
 				<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
 				<a href={resolve('/help/mcp')} class="btn">Connect your AI assistant</a>
 			</div>
-			<p class="hero-note">Free. You sign in with Discord.</p>
+			<p class="hero-note">It's free, and all you need is a Discord account.</p>
 		</div>
 
 		<figure class="chat">
