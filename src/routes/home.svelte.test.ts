@@ -62,11 +62,18 @@ describe('landing page', () => {
 	it('names everything you can track', async () => {
 		await render(HomePage);
 
-		for (const part of ['Keyboards', 'Switches', 'Keycaps', 'EC parts', 'Deskmats', 'Builds']) {
-			await expect.element(page.getByRole('heading', { name: part, exact: true })).toBeVisible();
+		const track = page.getByRole('region', { name: 'What goes into a build' });
+		await expect.element(track.getByRole('img', { name: /^A public build/ })).toBeVisible();
+		for (const part of [
+			/its plate and PCB/,
+			/how many switches you have/,
+			/how you modded them/,
+			/keycap set/,
+			/Artisans and deskmats/,
+			/domes, sliders, housings and springs/
+		]) {
+			await expect.element(track.getByText(part)).toBeVisible();
 		}
-		await expect.element(page.getByText(/how you modded them/)).toBeVisible();
-		await expect.element(page.getByText(/artisans to go with them/)).toBeVisible();
 	});
 
 	it("suggests asking what's free and what's on its way", async () => {

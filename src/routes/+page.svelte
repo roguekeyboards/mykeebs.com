@@ -7,18 +7,6 @@
 	import detailsPhone from '#lib/assets/landing/build-details-phone.webp';
 	import detailsDesktop from '#lib/assets/landing/build-details-desktop.webp';
 
-	const parts = [
-		{ name: 'Keyboards', detail: 'With their plates and PCBs.' },
-		{
-			name: 'Switches',
-			detail: 'How many you have, where they came from, and how you modded them.'
-		},
-		{ name: 'Keycaps', detail: 'Sets with the kits you bought, and artisans to go with them.' },
-		{ name: 'EC parts', detail: 'Domes, sliders, housings and springs for Topre-style boards.' },
-		{ name: 'Deskmats', detail: 'And the keycap sets they go with.' },
-		{ name: 'Builds', detail: "Which parts went together, and what's free for the next one." }
-	];
-
 	const statuses = [
 		{ label: 'Planned', icon: ClipboardList },
 		{ label: 'Ordered', icon: ShoppingBag },
@@ -85,15 +73,27 @@
 	</section>
 
 	<section class="band" aria-labelledby="track-title">
-		<h2 id="track-title">What you can track</h2>
-		<ul class="parts" role="list">
-			{#each parts as part (part.name)}
-				<li>
-					<h3>{part.name}</h3>
-					<p>{part.detail}</p>
-				</li>
-			{/each}
-		</ul>
+		<h2 id="track-title">What goes into a build</h2>
+		<p class="band-lede">
+			Here's one in mykeebs: the board, its plate and PCB, and the switches and keycaps on it. Put
+			your parts into builds, and you can see what's still free for the next one.
+		</p>
+		<picture>
+			<source media="(max-width: 767px)" srcset={detailsPhone} width="716" height="1600" />
+			<img
+				class="details"
+				src={detailsDesktop}
+				width="2048"
+				height="948"
+				alt="A public build in mykeebs: the Derivative R1, with four photos, its plate, PCB, mount and stabilizers, 62 HMX Azalea switches and a Monokai Material 2 base kit."
+				loading="lazy"
+			/>
+		</picture>
+		<p class="band-lede track-more">
+			You can note how many switches you have, where they came from and how you modded them, and
+			which kits you bought with each keycap set. Artisans and deskmats have a place too, and so do
+			the domes, sliders, housings and springs for Topre-style boards.
+		</p>
 	</section>
 
 	<section class="band split" aria-labelledby="ask-title">
@@ -182,22 +182,14 @@
 			Discord.
 		</p>
 		<p><a href={DISCOVER_URL} rel="external">Discover builders</a></p>
-		<picture>
-			<source media="(max-width: 767px)" srcset={detailsPhone} width="716" height="1600" />
-			<img
-				class="details"
-				src={detailsDesktop}
-				width="2048"
-				height="948"
-				alt="A public build in mykeebs: the Derivative R1, with four photos, its plate, PCB, mount and stabilizers, 62 HMX Azalea switches and a Monokai Material 2 base kit."
-				loading="lazy"
-			/>
-		</picture>
 	</section>
 
-	<section class="closing" aria-labelledby="closing-title">
+	<section class="band" aria-labelledby="closing-title">
 		<h2 id="closing-title">Start your collection</h2>
-		<p>Free, with no ads and no tracking. Sign in with Discord.</p>
+		<p class="band-lede closing-lede">
+			mykeebs is free, with no ads or tracking. Sign in with your Discord account and add your first
+			board.
+		</p>
 		<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
 		<p class="closing-note">
 			An AI wrote the code for mykeebs, under its developer's direction.
@@ -352,7 +344,6 @@
 		padding: 0.875rem 1rem;
 		background: var(--surface);
 		border: 1px solid var(--border);
-		border-left: 3px solid var(--accent);
 		border-radius: 0.375rem;
 		font-size: 0.9375rem;
 	}
@@ -403,22 +394,6 @@
 
 	.split .chat p {
 		color: var(--text);
-	}
-
-	.parts {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 1.5rem 2rem;
-	}
-
-	.parts li {
-		padding-top: 1rem;
-		border-top: 2px solid var(--accent);
-	}
-
-	.parts p {
-		margin-top: 0.375rem;
-		color: var(--text-muted);
 	}
 
 	.prompts-title {
@@ -496,6 +471,10 @@
 		color: var(--text-muted);
 	}
 
+	.track-more {
+		margin-top: 1.5rem;
+	}
+
 	.details {
 		width: 100%;
 		height: auto;
@@ -511,22 +490,13 @@
 
 	/* Closing */
 
-	.closing {
-		margin-top: 1rem;
-		padding: 3rem 1.5rem;
-		text-align: center;
-		background: var(--bg-raised);
-		border: 1px solid var(--border);
-		border-radius: 0.75rem;
-	}
-
-	.closing p {
-		color: var(--text-muted);
+	.closing-lede {
 		margin-bottom: 1.5rem;
 	}
 
-	.closing .closing-note {
-		margin: 1.5rem 0 0;
+	.closing-note {
+		margin-top: 1.5rem;
 		font-size: 0.875rem;
+		color: var(--text-muted);
 	}
 </style>

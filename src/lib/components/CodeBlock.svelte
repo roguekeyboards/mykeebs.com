@@ -35,7 +35,6 @@
 		padding: 0.75rem 5rem 0.75rem 1rem;
 		background: var(--bg-raised);
 		border: 1px solid var(--border);
-		border-left: 3px solid var(--accent);
 		border-radius: 6px;
 	}
 

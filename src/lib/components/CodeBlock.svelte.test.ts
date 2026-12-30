@@ -23,6 +23,15 @@ describe('CodeBlock', () => {
 		expect(getComputedStyle(code).fontFamily).toMatch(/^"?JetBrains Mono/);
 	});
 
+	it('has the same border on every side', async () => {
+		await render(CodeBlock, { code: 'claude mcp remove mykeebs' });
+		const block = page.getByText('claude mcp remove mykeebs').element().closest('pre')!;
+		const style = getComputedStyle(block);
+
+		expect(style.borderLeftWidth).toBe(style.borderRightWidth);
+		expect(style.borderLeftColor).toBe(style.borderRightColor);
+	});
+
 	it("copies the code without a shell block's prompt", async () => {
 		const writeText = vi.spyOn(navigator.clipboard, 'writeText').mockResolvedValue();
 		await render(CodeBlock, { code: 'claude mcp remove mykeebs', shell: true });
