@@ -26,6 +26,21 @@ describe('landing page', () => {
 		expect(signIn.all()).toHaveLength(2);
 	});
 
+	it('shows a real build and its details in the app', async () => {
+		await render(HomePage);
+
+		for (const name of [/^A 60% keyboard/, /^A public build in mykeebs/]) {
+			const image = page.getByRole('img', { name });
+			await expect.element(image).toHaveAttribute('width');
+			await expect.element(image).toHaveAttribute('height');
+			const element = image.element() as HTMLImageElement;
+			expect(new URL(element.src).origin).toBe(location.origin);
+			element.loading = 'eager';
+			await element.decode();
+			expect(element.naturalWidth).toBeGreaterThan(0);
+		}
+	});
+
 	it('leads with connecting an AI assistant', async () => {
 		await render(HomePage);
 
