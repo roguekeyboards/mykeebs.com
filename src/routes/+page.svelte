@@ -2,6 +2,10 @@
 	import { resolve } from '$app/paths';
 	import { ClipboardList, Globe, Lock, Package, ShoppingBag, Truck, User } from '@lucide/svelte';
 	import { APP_URL, DISCOVER_URL } from '#lib/links.js';
+	import buildPhotoSmall from '#lib/assets/landing/derivative-r1-640.webp';
+	import buildPhotoLarge from '#lib/assets/landing/derivative-r1-1200.webp';
+	import detailsPhone from '#lib/assets/landing/build-details-phone.webp';
+	import detailsDesktop from '#lib/assets/landing/build-details-desktop.webp';
 
 	const parts = [
 		{ name: 'Keyboards', detail: 'With their plates and PCBs.' },
@@ -64,6 +68,50 @@
 			<p class="hero-note">It's free, and all you need is a Discord account.</p>
 		</div>
 
+		<figure class="hero-photo">
+			<img
+				src={buildPhotoLarge}
+				srcset="{buildPhotoSmall} 640w, {buildPhotoLarge} 1200w"
+				sizes="(min-width: 1120px) 480px, (min-width: 900px) 45vw, calc(100vw - 2rem)"
+				width="1200"
+				height="800"
+				alt="A 60% keyboard with a dark red case and dark grey keycaps, on a stone ledge."
+				fetchpriority="high"
+			/>
+			<figcaption>
+				Derivative R1 by JJW Concepts, with HMX Azaleas and Monokai Material 2.
+			</figcaption>
+		</figure>
+	</section>
+
+	<section class="band" aria-labelledby="track-title">
+		<h2 id="track-title">What you can track</h2>
+		<ul class="parts" role="list">
+			{#each parts as part (part.name)}
+				<li>
+					<h3>{part.name}</h3>
+					<p>{part.detail}</p>
+				</li>
+			{/each}
+		</ul>
+	</section>
+
+	<section class="band split" aria-labelledby="ask-title">
+		<div>
+			<h2 id="ask-title">Or just ask</h2>
+			<p>
+				Connect Claude, or any other assistant that supports MCP, and manage your collection in your
+				own words. It can do almost anything the app can, photos included. It acts as you, so it
+				only sees and changes what you could.
+			</p>
+			<p><a href={resolve('/help/mcp')}>Set up your assistant</a></p>
+			<h3 class="prompts-title">Things to ask</h3>
+			<ul class="prompts" role="list">
+				{#each prompts as prompt (prompt)}
+					<li>{prompt}</li>
+				{/each}
+			</ul>
+		</div>
 		<figure class="chat">
 			<figcaption class="sr-only">
 				An example of asking an AI assistant connected to mykeebs to add switches.
@@ -89,38 +137,6 @@
 				</dl>
 			</div>
 		</figure>
-	</section>
-
-	<section class="band" aria-labelledby="track-title">
-		<h2 id="track-title">What you can track</h2>
-		<ul class="parts" role="list">
-			{#each parts as part (part.name)}
-				<li>
-					<h3>{part.name}</h3>
-					<p>{part.detail}</p>
-				</li>
-			{/each}
-		</ul>
-	</section>
-
-	<section class="band split" aria-labelledby="ask-title">
-		<div>
-			<h2 id="ask-title">Or just ask</h2>
-			<p>
-				Connect Claude, or any other assistant that supports MCP, and manage your collection in your
-				own words. It can do almost anything the app can, photos included. It acts as you, so it
-				only sees and changes what you could.
-			</p>
-			<p><a href={resolve('/help/mcp')}>Set up your assistant</a></p>
-		</div>
-		<div>
-			<h3 class="prompts-title">Things to ask</h3>
-			<ul class="prompts" role="list">
-				{#each prompts as prompt (prompt)}
-					<li>{prompt}</li>
-				{/each}
-			</ul>
-		</div>
 	</section>
 
 	<section class="band" aria-labelledby="status-title">
@@ -166,6 +182,17 @@
 			Discord.
 		</p>
 		<p><a href={DISCOVER_URL} rel="external">Discover builders</a></p>
+		<picture>
+			<source media="(max-width: 767px)" srcset={detailsPhone} width="716" height="1600" />
+			<img
+				class="details"
+				src={detailsDesktop}
+				width="2048"
+				height="948"
+				alt="A public build in mykeebs: the Derivative R1, with four photos, its plate, PCB, mount and stabilizers, 62 HMX Azalea switches and a Monokai Material 2 base kit."
+				loading="lazy"
+			/>
+		</picture>
 	</section>
 
 	<section class="closing" aria-labelledby="closing-title">
@@ -259,9 +286,26 @@
 		color: var(--text-muted);
 	}
 
+	.hero-photo {
+		margin: 0;
+	}
+
+	.hero-photo img {
+		width: 100%;
+		height: auto;
+		border-radius: 0.75rem;
+	}
+
+	.hero-photo figcaption {
+		margin-top: 0.75rem;
+		font-size: 0.875rem;
+		color: var(--text-muted);
+	}
+
 	/* The example conversation: the page's one picture of what the MCP connection does. */
 
 	.chat {
+		align-self: start;
 		margin: 0;
 		padding: 1.25rem;
 		background: var(--bg-raised);
@@ -357,6 +401,10 @@
 		color: var(--text-muted);
 	}
 
+	.split .chat p {
+		color: var(--text);
+	}
+
 	.parts {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
@@ -374,7 +422,7 @@
 	}
 
 	.prompts-title {
-		margin-bottom: 1rem;
+		margin: 2rem 0 1rem;
 	}
 
 	.prompts {
@@ -446,6 +494,19 @@
 
 	.audience-detail {
 		color: var(--text-muted);
+	}
+
+	.details {
+		width: 100%;
+		height: auto;
+		margin-top: 2rem;
+		border-radius: 0.75rem;
+	}
+
+	@media (max-width: 767px) {
+		.details {
+			max-width: 22.375rem;
+		}
 	}
 
 	/* Closing */

@@ -1,6 +1,7 @@
 import { page } from 'vitest/browser';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
+import '../../routes/layout.css';
 import CodeBlock from './CodeBlock.svelte';
 
 afterEach(() => {
@@ -13,6 +14,13 @@ describe('CodeBlock', () => {
 		await render(CodeBlock, { code: 'claude mcp remove mykeebs' });
 
 		await expect.element(page.getByText('claude mcp remove mykeebs')).toBeVisible();
+	});
+
+	it('uses the brand mono font', async () => {
+		await render(CodeBlock, { code: 'claude mcp remove mykeebs' });
+		const code = page.getByText('claude mcp remove mykeebs').element();
+
+		expect(getComputedStyle(code).fontFamily).toMatch(/^"?JetBrains Mono/);
 	});
 
 	it("copies the code without a shell block's prompt", async () => {
