@@ -61,7 +61,7 @@
 				<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
 				<a href={resolve('/help/mcp')} class="btn">Connect your AI assistant</a>
 			</div>
-			<p class="hero-note">Free. You sign in with Discord.</p>
+			<p class="hero-note">It's free, and all you need is a Discord account.</p>
 		</div>
 
 		<figure class="chat">
