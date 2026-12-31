@@ -3,15 +3,13 @@
 -->
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import PageMeta from '#lib/components/PageMeta.svelte';
 </script>
 
-<svelte:head>
-	<title>How AI is used to build mykeebs · mykeebs</title>
-	<meta
-		name="description"
-		content="mykeebs was designed by its developer. An AI wrote the code, under the developer's direction, and every change was reviewed before it shipped."
-	/>
-</svelte:head>
+<PageMeta
+	title="How AI is used to build mykeebs · mykeebs"
+	description="mykeebs was designed by its developer. An AI wrote the code, under the developer's direction, and every change was reviewed before it shipped."
+/>
 
 <article class="doc">
 	<h1>How AI is used to build mykeebs</h1>

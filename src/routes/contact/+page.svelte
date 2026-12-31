@@ -1,12 +1,10 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import PageMeta from '#lib/components/PageMeta.svelte';
 	import { DISCORD_URL, PROFILE_SETTINGS_URL, SUPPORT_EMAIL } from '#lib/links.js';
 </script>
 
-<svelte:head>
-	<title>Contact · mykeebs</title>
-	<meta name="description" content="How to get in touch about mykeebs." />
-</svelte:head>
+<PageMeta title="Contact · mykeebs" description="How to get in touch about mykeebs." />
 
 <article class="doc">
 	<h1>Contact</h1>

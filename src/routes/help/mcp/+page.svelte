@@ -3,16 +3,14 @@
 -->
 <script lang="ts">
 	import CodeBlock from '#lib/components/CodeBlock.svelte';
+	import PageMeta from '#lib/components/PageMeta.svelte';
 	import { APP_URL, IMAGE_UPLOAD_HOST, MCP_URL } from '#lib/links.js';
 </script>
 
-<svelte:head>
-	<title>Using mykeebs with an AI assistant · mykeebs</title>
-	<meta
-		name="description"
-		content="Connect Claude, or any other assistant that supports MCP, to your mykeebs collection."
-	/>
-</svelte:head>
+<PageMeta
+	title="Using mykeebs with an AI assistant · mykeebs"
+	description="Connect Claude, or any other assistant that supports MCP, to your mykeebs collection."
+/>
 
 <article class="doc">
 	<h1>Using mykeebs with an AI assistant</h1>

@@ -2,10 +2,14 @@
   Names the processors mykeebs actually uses (Stytch, AWS, Cloudflare, Discord) and the retention
   periods set in mykeebs-api's template.yaml, so it has to change when either does.
 -->
-<svelte:head>
-	<title>Privacy Policy · mykeebs</title>
-	<meta name="description" content="What mykeebs collects, why, who handles it and for how long." />
-</svelte:head>
+<script lang="ts">
+	import PageMeta from '#lib/components/PageMeta.svelte';
+</script>
+
+<PageMeta
+	title="Privacy Policy · mykeebs"
+	description="What mykeebs collects, why, who handles it and for how long."
+/>
 
 <article class="doc">
 	<h1>Privacy Policy</h1>
