@@ -8,7 +8,7 @@
 	import logo from '@roguekeyboards/mykeebs-brand/logo-horizontal-on-dark.svg';
 	import mark from '@roguekeyboards/mykeebs-brand/mark-on-dark.svg';
 	import discordLogo from '#lib/assets/discord/Discord-Symbol-White.svg';
-	import { APP_URL, DISCORD_URL, ROGUE_KEYBOARDS_URL } from '#lib/links.js';
+	import { DISCORD_URL, ROGUE_KEYBOARDS_URL, SIGN_IN_URL } from '#lib/links.js';
 
 	let { children } = $props();
 	// Prerendered with the build's year; hydration rewrites the text with the visitor's.
@@ -26,7 +26,7 @@
 		<img src={mark} alt="mykeebs" class="sm:hidden" />
 		<img src={logo} alt="mykeebs" class="hidden sm:block" />
 	</a>
-	<a href={APP_URL} rel="external" class="btn btn-accent">
+	<a href={SIGN_IN_URL} rel="external" class="btn btn-accent">
 		Open the app
 		<ExternalLink class="h-4 w-4" aria-hidden="true" />
 	</a>

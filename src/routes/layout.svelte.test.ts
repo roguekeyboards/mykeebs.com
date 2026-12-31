@@ -36,12 +36,12 @@ describe('root layout', () => {
 			.toHaveAttribute('href', '/');
 	});
 
-	it('links the prod app from the header', async () => {
+	it('sends the header app link straight to sign-in on prod', async () => {
 		await renderLayout();
 
 		await expect
 			.element(page.getByRole('banner').getByRole('link', { name: 'Open the app' }))
-			.toHaveAttribute('href', 'https://mykeebs.info');
+			.toHaveAttribute('href', 'https://mykeebs.info/sign-in');
 	});
 
 	it('links the guides and contact page from the footer navigation', async () => {
