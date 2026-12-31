@@ -1,7 +1,7 @@
 import { page } from 'vitest/browser';
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
-import { APP_URL, DISCOVER_URL, EXAMPLE_COLLECTION_URL, MCP_URL } from '#lib/links.js';
+import { DISCOVER_URL, EXAMPLE_COLLECTION_URL, MCP_URL } from '#lib/links.js';
 import HomePage from './+page.svelte';
 
 describe('landing page', () => {
@@ -21,12 +21,15 @@ describe('landing page', () => {
 			.toBeVisible();
 	});
 
-	it('sends sign-in to the app', async () => {
+	it('sends both sign-in links straight to sign-in', async () => {
 		await render(HomePage);
 		const signIn = page.getByRole('link', { name: 'Sign in or create an account' });
 
-		await expect.element(signIn.first()).toHaveAttribute('href', APP_URL);
+		await expect.element(signIn.first()).toBeVisible();
 		expect(signIn.all()).toHaveLength(2);
+		for (const link of signIn.all()) {
+			await expect.element(link).toHaveAttribute('href', 'https://mykeebs.info/sign-in');
+		}
 	});
 
 	it('shows a real build and its details in the app', async () => {
