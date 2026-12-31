@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.8.0...v1.9.0) (2026-12-31)
+
+
+### Features
+
+* add link previews and link a real collection from the landing page ([#211](https://github.com/roguekeyboards/mykeebs.com/issues/211)) ([b0c6f42](https://github.com/roguekeyboards/mykeebs.com/commit/b0c6f4280ef32d6ff7f10c985aeda3f4412178fb))
+
 ## [1.8.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.7.0...v1.8.0) (2026-12-30)
 
 
