@@ -1,7 +1,7 @@
 import { page } from 'vitest/browser';
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
-import { APP_URL, DISCOVER_URL, MCP_URL } from '#lib/links.js';
+import { APP_URL, DISCOVER_URL, EXAMPLE_COLLECTION_URL, MCP_URL } from '#lib/links.js';
 import HomePage from './+page.svelte';
 
 describe('landing page', () => {
@@ -12,6 +12,9 @@ describe('landing page', () => {
 			.element(page.getByRole('heading', { level: 1 }))
 			.toHaveTextContent('Track your keyboards from group buy to finished build.');
 		expect(document.title).toBe('mykeebs: track your keyboards from group buy to finished build');
+		expect(document.querySelector('meta[name="description"]')?.getAttribute('content')).toBe(
+			"Keep your keyboards, switches, keycaps and spare parts in one place, and see what's free for the next board. Update it in the app, or just ask your AI assistant."
+		);
 		await expect.element(page.getByText(/see what's free for the next/)).toBeVisible();
 		await expect
 			.element(page.getByText("It's free, and all you need is a Discord account."))
@@ -111,12 +114,22 @@ describe('landing page', () => {
 			.toBeVisible();
 	});
 
-	it('links Discover in the app and the AI statement', async () => {
+	it('offers one real collection to look through, and Discover after it', async () => {
 		await render(HomePage);
+		const section = page.getByRole('region', { name: 'See a real collection' });
 
 		await expect
-			.element(page.getByRole('link', { name: 'Discover builders' }))
+			.element(section.getByRole('link', { name: "Browse rogue.serenity's builds" }))
+			.toHaveAttribute('href', EXAMPLE_COLLECTION_URL);
+		await expect
+			.element(section.getByRole('link', { name: 'Discover' }))
 			.toHaveAttribute('href', DISCOVER_URL);
+		expect(page.getByText(/others are building|other builders/).all()).toHaveLength(0);
+	});
+
+	it('links the AI statement', async () => {
+		await render(HomePage);
+
 		await expect
 			.element(page.getByRole('link', { name: 'How AI is used' }))
 			.toHaveAttribute('href', '/about/ai');

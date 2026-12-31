@@ -1,7 +1,8 @@
-<svelte:head>
-	<title>Terms of Service · mykeebs</title>
-	<meta name="description" content="The rules for using mykeebs." />
-</svelte:head>
+<script lang="ts">
+	import PageMeta from '#lib/components/PageMeta.svelte';
+</script>
+
+<PageMeta title="Terms of Service · mykeebs" description="The rules for using mykeebs." />
 
 <article class="doc">
 	<h1>Terms of Service</h1>

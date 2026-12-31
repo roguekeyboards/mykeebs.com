@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { ClipboardList, Globe, Lock, Package, ShoppingBag, Truck, User } from '@lucide/svelte';
-	import { APP_URL, DISCOVER_URL } from '#lib/links.js';
+	import PageMeta from '#lib/components/PageMeta.svelte';
+	import { APP_URL, DISCOVER_URL, EXAMPLE_COLLECTION_URL } from '#lib/links.js';
 	import buildPhotoSmall from '#lib/assets/landing/derivative-r1-640.webp';
 	import buildPhotoLarge from '#lib/assets/landing/derivative-r1-1200.webp';
 	import detailsPhone from '#lib/assets/landing/build-details-phone.webp';
@@ -33,13 +34,10 @@
 	];
 </script>
 
-<svelte:head>
-	<title>mykeebs: track your keyboards from group buy to finished build</title>
-	<meta
-		name="description"
-		content="Track your keyboards, switches, keycaps and builds, from planned to delivered, in the app or by asking your AI assistant."
-	/>
-</svelte:head>
+<PageMeta
+	title="mykeebs: track your keyboards from group buy to finished build"
+	description="Keep your keyboards, switches, keycaps and spare parts in one place, and see what's free for the next board. Update it in the app, or just ask your AI assistant."
+/>
 
 <div class="landing">
 	<section class="hero" aria-labelledby="hero-title">
@@ -174,14 +172,17 @@
 		</ul>
 	</section>
 
-	<section class="band" aria-labelledby="discover-title">
-		<h2 id="discover-title">See what others are building</h2>
+	<section class="band" aria-labelledby="collection-title">
+		<h2 id="collection-title">See a real collection</h2>
 		<p class="band-lede">
-			Browse other builders' public collections and builds, and find people in the builder
-			directory. Share a link to your public builds and items, and it shows a preview in apps like
+			The developer of mykeebs uses it too. Look through their builds, and the parts that went into
+			each one. Share a link to your public builds and items, and it shows a preview in apps like
 			Discord.
 		</p>
-		<p><a href={DISCOVER_URL} rel="external">Discover builders</a></p>
+		<p><a href={EXAMPLE_COLLECTION_URL} rel="external">Browse rogue.serenity's builds</a></p>
+		<p class="discover-note">
+			Public collections are listed in <a href={DISCOVER_URL} rel="external">Discover</a>.
+		</p>
 	</section>
 
 	<section class="band" aria-labelledby="closing-title">
@@ -486,6 +487,12 @@
 		.details {
 			max-width: 22.375rem;
 		}
+	}
+
+	.discover-note {
+		margin-top: 0.75rem;
+		font-size: 0.875rem;
+		color: var(--text-muted);
 	}
 
 	/* Closing */

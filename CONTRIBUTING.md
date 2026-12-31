@@ -49,6 +49,8 @@ Name new test files to match whichever project they belong in. Run a single file
 - Svelte 5 runes mode is forced project-wide (see `vite.config.ts`'s `compilerOptions.runes`).
 - Every route is prerendered (`src/routes/+layout.ts`). A page that can't be rendered at build time
   doesn't belong on this site.
+- Every page sets its title and description with `src/lib/components/PageMeta.svelte`, which also
+  adds the link preview tags. The preview picture is `static/link-preview.jpg`.
 - Links to the app and API go through `src/lib/links.ts`, and always point at prod.
 - The CSP is in `vite.config.ts` and emitted by SvelteKit as a `<meta>` tag with a hash of its
   inline script. Headers a `<meta>` can't set (`frame-ancestors`, HSTS, …) are in `static/_headers`,
