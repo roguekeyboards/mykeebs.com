@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.9.0...v1.10.0) (2026-12-31)
+
+
+### Features
+
+* send landing page sign-in links straight to sign-in ([#213](https://github.com/roguekeyboards/mykeebs.com/issues/213)) ([b91e5e6](https://github.com/roguekeyboards/mykeebs.com/commit/b91e5e6020d767291f7a6eecce77aeed14fe44cb))
+* send the header app button straight to sign-in ([#215](https://github.com/roguekeyboards/mykeebs.com/issues/215)) ([3abfade](https://github.com/roguekeyboards/mykeebs.com/commit/3abfade0670bc070de9170fc9628ee7a53e72c85))
+
 ## [1.9.0](https://github.com/roguekeyboards/mykeebs.com/compare/v1.8.0...v1.9.0) (2026-12-31)
 
 
