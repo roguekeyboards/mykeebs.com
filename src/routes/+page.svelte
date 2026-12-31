@@ -2,7 +2,7 @@
 	import { resolve } from '$app/paths';
 	import { ClipboardList, Globe, Lock, Package, ShoppingBag, Truck, User } from '@lucide/svelte';
 	import PageMeta from '#lib/components/PageMeta.svelte';
-	import { APP_URL, DISCOVER_URL, EXAMPLE_COLLECTION_URL } from '#lib/links.js';
+	import { DISCOVER_URL, EXAMPLE_COLLECTION_URL, SIGN_IN_URL } from '#lib/links.js';
 	import buildPhotoSmall from '#lib/assets/landing/derivative-r1-640.webp';
 	import buildPhotoLarge from '#lib/assets/landing/derivative-r1-1200.webp';
 	import detailsPhone from '#lib/assets/landing/build-details-phone.webp';
@@ -48,7 +48,7 @@
 				board. Update it in the app, or just ask your AI assistant.
 			</p>
 			<div class="hero-actions">
-				<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
+				<a href={SIGN_IN_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
 				<a href={resolve('/help/mcp')} class="btn">Connect your AI assistant</a>
 			</div>
 			<p class="hero-note">It's free, and all you need is a Discord account.</p>
@@ -191,7 +191,7 @@
 			mykeebs is free, with no ads or tracking. Sign in with your Discord account and add your first
 			board.
 		</p>
-		<a href={APP_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
+		<a href={SIGN_IN_URL} rel="external" class="btn btn-accent">Sign in or create an account</a>
 		<p class="closing-note">
 			An AI wrote the code for mykeebs, under its developer's direction.
 			<a href={resolve('/about/ai')}>How AI is used</a>
